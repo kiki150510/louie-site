@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+header {
+    width: 22%;
+    position: sticky;
+    top: 0;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    height: 100vh;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+}
+
+header ul {
+    text-decoration: none;
+    list-style: none;
+    color: rgba(0, 0, 0, 0.336);
+    padding-left: 0%;
+}
+
+body header h1 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    font-weight: 800;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+header ul li {
+
+    color: rgba(0, 0, 0, 0.336);
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+#mosso {
+    background-image: url(image/author.jpg);
+    width: 160px;
+    height: 160px;
+    background-size: cover;
+    border-radius: 50%;
+    margin-top: 45px;
+    background-position: center center;
+
+}
+
+#coco {
+    top: 50px;
+
+}
+
+
+#texto01 {
+    font-family: "Montserrat", sans-serif;
+
+
+
+}
+
+#sec01 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 78%;
+    position: relative;
+    z-index: 2;
+}
+
+#texto02 {
+    font-weight: 800;
+    margin-left: 45px;
+    line-height: 50px;
+
+
+}
+
+#douradinho {
+    color: #ccb78f;
+
+}
+
+#sec01>img {
+    object-fit: cover;
+}
+
+#textinho {
+    margin-top: 30px;
+    color: #999999;
+    font-weight: 500;
+    margin-left: 45px;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif;
+}
+
+#coisa {
+    position: relative;
+    display: inline-block;
+}
+
+#escondidinho {
+    position: relative;
+    font-size: 70px;
+    color: #ededed;
+    z-index: -99;
+}
+
+#helou {
+    position: absolute;
+    top: 47px;
+    color: #bfbfbf;
+    z-index: 99;
+    margin-left: 60px;
+    font-size: 24px;
+}
+
+#ultimo01{
+    font-family: "Herr Von Muellerhoff", cursive;
+    margin-bottom: 8px;
+    font-weight: 400;
+    margin-left: 45px;
+    margin-top: 30px;
+    font-size: 43px;
+    margin-bottom: 30px;
+}
+
+
+.socials{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-image:none;
+    margin-left: 45px;
+
+    img { width: 30px;
+    height: 30px;
+    margin-left: 25px;
+
+}
+}
+#sec02 { margin-left: 22%;
+width: 300%;}
+
+#sec02>div{
+font-size: 16px;
+color: rgba(0, 0, 0, 0.8);
+text-align: center;
+margin-bottom: 24px;
+margin-top: 60px;
+font-weight: 700;
+line-height: 1.5;
+letter-spacing: 3px;
+font-family: "Poppins", Arial, sans-serif;
+
+}
+
+.instagram{
+    position: absolute;
+    z-index: 1;
+    width: 67px;
+    height: 67px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+}
+
+.img{
+    display: flex;
+    margin-left: 12%;
+}
+
+.img>div{
+position: relative;
+}
+
+.img>div:hover .instagram{
+    opacity: 1;
+}
+
+.img>div>img{
+    object-fit: cover;
+}
+
+.img>div:hover{
+    opacity: 90%;
+    filter: brightness(0.5); 
+    transition: 0.4s;
+}
+
+footer{
+    background: #242423;
+    width: 78%;
+    margin-left: 22%;
+    height: 600px;
+    padding: 84px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+}
+
+footer ul{
+    list-style: none;
+   
+    
+}
+
+hr{
+    width: 330px;
+    border-color: #999999;
+
+}
+
+.cocozao{
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+#davizao{
+    width: 300px;
+height: 200PX;
+}
+
+.litamanho{
+    width: 330px;
+    display: flex;
+    color: #999999;
+    justify-content: space-between;
+}
+.di{
+    margin-left: 150px;
+    color: white;
+}
+
+#jujubinha1{
+    margin-left: 400px;
+    margin-top: -200PX;
+}
+
+#jujubinha2{
+width: 500PX;
+list-style: none;
+margin-left: 900px;
+margin-top: -250PX;
+
+}
+
+#copyright{
+    margin-top: 160px;
+    margin-left: 150px;
+    color: #999999;
+    font-size: 16px;
+}
+
+
+#marco{
+    color: #999999;
+}
+
+#davizao img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.antonio{
+    display: flex;
+}
+
+antonio li{
+    height: 100px;
+}
